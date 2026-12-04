@@ -22,7 +22,7 @@ android {
         versionName = flutter.versionName
     }
 
-   buildTypes {
+    buildTypes {
         release {
             signingConfig = signingConfigs.getByName("debug")
             isMinifyEnabled = true
@@ -33,6 +33,7 @@ android {
             )
         }
     }
+}
 
 kotlin {
     compilerOptions {
