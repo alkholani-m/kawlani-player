@@ -29,8 +29,7 @@ dependencies:
   screen_brightness: ^2.0.0
   volume_controller: ^3.1.0
 
-  # وضع صورة داخل صورة (PiP) وإبقاء الشاشة مضاءة وتخزين التقدم
-  floating: ^2.0.1
+  # إبقاء الشاشة مضاءة وتخزين التقدم (صورة داخل صورة أصبحت مدمجة أصلياً بدون حزم خارجية)
   wakelock_plus: ^1.2.8
   shared_preferences: ^2.3.2
 
